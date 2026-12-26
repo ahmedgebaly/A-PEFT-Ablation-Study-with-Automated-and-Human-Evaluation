@@ -1,0 +1,82 @@
+1. Collection: AAST 2026 SQuAD QLoRA Epoch Ablation Scenario 1.1:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-e5
+
+---
+
+2. Collection: AAST 2026 SQuAD-then-SciQ 10% Replay Scenario 1.2:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-e5
+
+---
+
+3. Collection: AAST 2026 SQuAD QLoRA Epoch Ablation Scenario 2.1:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-v2-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-v2-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-v2-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-v2-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-QLoRA-v2-e5
+
+
+---
+
+
+4. Collection: AAST 2026 SQuAD-then-SciQ 10% Replay Scenario 2.2:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-v2-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-v2-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-v2-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-v2-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SQuAD-then-SciQ-QLoRA-v2-e5
+
+
+---
+
+
+5. Collection: AAST 2026 SciQ QLoRA Epoch Ablation Scenario 3.1:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-e5
+
+
+---
+
+
+6. Collection: AAST 2026 SciQ-then-SQuAD 10% Replay Scenario 3.2:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-e5
+
+
+---
+
+
+7. Collection: AAST 2026 SciQ QLoRA Epoch Ablation Scenario 4.1:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-v2-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-v2-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-v2-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-v2-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-QLoRA-v2-e5
+
+
+---
+
+
+8. Collection: AAST 2026 SciQ-then-SQuAD 10% Replay Scenario 4.2:
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e1
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e2
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e3
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e4
+ahmedelgebaly/Llama-3.1-8B-Instruct-SciQ-then-SQuAD-QLoRA-v2-e5
+
+
+************************************

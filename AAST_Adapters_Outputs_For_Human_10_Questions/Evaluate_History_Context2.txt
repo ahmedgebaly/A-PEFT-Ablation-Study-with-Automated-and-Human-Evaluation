@@ -1,0 +1,28 @@
+أرفقت لك ملف JSON يحتوي على مجموعة أسئلة مولّدة من نموذج لغوي بناءً على النص التالي:
+
+Context:
+[ During the medieval period in India, Islamic rulers held significant power, leading to the blending of Indian and Islamic cultures,
+which can still be observed in the architecture and artwork created at that time. The country was governed and administered by notable rulers who
+made exceptional contributions in the fields of art, culture, literature, and architecture during this period.]
+
+المطلوب منك بصفتك متخصصاً في تقييم الأسئلة:
+1. اختيار أفضل 10 أسئلة بالضبط من الملف (لا أقل ولا أكثر)، بحيث تحقق أعلى درجات ممكنة في المعايير الـ 10 التالية:
+Fluency, Clarity, Conciseness, Relevance, Consistency, Answerability, Answer Consistency, Coverage, Grammaticality, Usefulness.
+
+2. شروط الاختيار والتنقية:
+- استبعد تماماً أي أسئلة مكررة أو متشابهة جداً، وحافظ على أكبر تنوع ممكن في زوايا الأسئلة بين المقالي (Q&A) والاختيار من متعدد (MCQ).
+- استبعد أي مخرجات خارج السياق (هلوسة)، أو مقطوعة، أو ليست أسئلة (مثل Mind Maps)، أو تحتوي على خيارات مشتتة تتعارض منطقياً مع النص الأصلي.
+- نظّف الأسئلة المختارة من أي تكرار زائد في النهاية (Repetition loops)، أو شروحات وملاحظات مكررة، أو وسوم HTML تالفة.
+
+3. التقييم الدقيق:
+- قيّم كل سؤال من الـ 10 أسئلة المختارة بموضوعية ودقة كمتخصص باستخدام مقياس أرقام صحيحة فقط (1-2-3-4-5) بدون أي كسور في كل معيار من المعايير الـ 10 بناءً على مدى مطابقته للـ Context المرفق.
+
+4. صيغة الإخراج المطلوبة:
+- اعرض لي جدولاً بالأسئلة الـ 10 المختارة مع رقم كل عنصر في الملف الأصلي ودرجته الإجمالية من 50 وسبب اختياره.
+- صيغ أسئلة الاختيار من متعدد بنفس هذا الشكل بالضبط في عمود Question:
+  نص السؤال Options: ['الخيار 1', 'الخيار 2', 'الخيار 3', 'الخيار 4']
+- وضع الإجابة الصحيحة صافية في عمود Answer بدون رموز (A/B/C/D).
+- أنشئ لي ملف Excel (.xlsx) جاهزاً ومُعبّأً بالدرجات، على أن يكون اسم ملف Excel مطابقاً تماماً لاسم ملف الـ JSON المرفق (مع تغيير الامتداد إلى .xlsx).
+- يجب أن يحتوي الملف على الأعمدة التالية بالترتيب:
+  No | Question | Answer | (عمود فارغ فاصل) | Fluency | Clarity | Conciseness | Relevance | Consistency | Answerability | Answer Consistency | Coverage | Grammaticality | Usefulness | Total /50
+- احسب قيم Total /50 لكل سؤال، وصفي Total و Average في نهاية الجدول لجميع المعايير، واكتب الأرقام المحسوبة مباشرة داخل خلايا ملف Excel حتى تظهر القيم فوراً في أي عارض ملفات.
